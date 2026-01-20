@@ -6,7 +6,9 @@
         <sourceOutputDir name="target/generated-sources/annotations" />
         <sourceTestOutputDir name="target/generated-test-sources/test-annotations" />
         <outputRelativeToContentRoot value="true" />
+        <module name="dmybatis-spring-boot-starter" />
         <module name="springboot-create-manual" />
+        <module name="dmybatis-spring-boot-autoconfigure" />
       </profile>
     </annotationProcessing>
   </component>
